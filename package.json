@@ -1,0 +1,25 @@
+{
+  "name": "@codeaustral-oss/missed-call-roi-calc",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SMB & home-services missed-call revenue leakage and AI receptionist payback calculator with industry presets and CSV export.",
+  "main": "calc.mjs",
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "missed-calls",
+    "roi-calculator",
+    "home-services",
+    "hvac",
+    "plumbing",
+    "dental",
+    "voice-ai"
+  ],
+  "license": "MIT",
+  "homepage": "https://codeaustral-oss.github.io/missed-call-roi-calc/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codeaustral-oss/missed-call-roi-calc.git"
+  }
+}
