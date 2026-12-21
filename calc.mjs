@@ -24,8 +24,9 @@ export function calculateMissedCallRoi({
   const monthlyRevenueLost = Math.round(lostJobsPerMonth * avgTicket);
   const annualRevenueLost = monthlyRevenueLost * 12;
 
-  const recoveredJobsPerMonth = Number((lostJobsPerMonth * (answerRecoveryPct / 100)).toFixed(1));
-  const monthlyRecoveredRevenue = Math.round(recoveredJobsPerMonth * avgTicket);
+  const expectedRecoveredJobs = lostJobsPerMonth * (answerRecoveryPct / 100);
+  const recoveredJobsPerMonth = Number(expectedRecoveredJobs.toFixed(1));
+  const monthlyRecoveredRevenue = Math.round(expectedRecoveredJobs * avgTicket);
   const monthlyRecoveredGrossProfit = Math.round(monthlyRecoveredRevenue * (grossMarginPct / 100));
   const netMonthlyGain = monthlyRecoveredGrossProfit - monthlySystemCost;
   const roiMultiple = monthlySystemCost > 0 ? Number((monthlyRecoveredGrossProfit / monthlySystemCost).toFixed(1)) : 0;
